@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "playerhighlight",
+  "version": "${version}",
+  "name": "Player Highlight",
+  "description": "Enemy / Friend list. Enemies are tinted red (85% opacity), friends gray (75% opacity). Client-side only.",
+  "authors": ["Your Name"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.playerhighlight.PlayerHighlightClient"]
+  },
+  "mixins": ["playerhighlight.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
